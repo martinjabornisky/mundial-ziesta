@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 70">
+  <defs>
+    <style>
+      .logo-text { font-family: 'Lexend', 'Arial Black', sans-serif; font-weight: 900; }
+    </style>
+    <mask id="tv-mask">
+      <rect width="280" height="70" fill="white" />
+      <text x="245" y="47" class="logo-text" fill="black" font-size="24" text-anchor="middle" letter-spacing="-1">TV</text>
+    </mask>
+  </defs>
+  <!-- "ziesta" text -->
+  <text x="0" y="55" class="logo-text" fill="currentColor" font-size="60" letter-spacing="-2">ziesta</text>
+  <!-- TV circle with carved text -->
+  <circle cx="245" cy="38" r="28" fill="currentColor" mask="url(#tv-mask)" />
+</svg>
